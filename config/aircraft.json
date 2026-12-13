@@ -65,19 +65,6 @@
             "home_icon": "ka50_p.png",
             "wip": true,
             "popup_image": "f14_pop.png"
-        },
-        {
-            "id": "ka-50",
-            "name": "KA-50",
-            "model": "BLACK SHARK (WIP)",
-            "catalog_prefix": "KA-50_",
-            "icon": "ka-50.png",
-            "images_folder": "ka-50",
-            "dcs_folder": "KA-50_BLACK_SHARK",
-            "enabled": true,
-            "home_icon": "ka50_p.png",
-            "wip": true,
-            "popup_image": "f14_pop.png"
         }
     ]
 }

@@ -1,0 +1,70 @@
+
+{
+    "aircraft": [
+        {
+            "id": "f14",
+            "name": "F-14B(U)",
+            "model": "TOMCAT",
+            "catalog_prefix": "F14_",
+            "icon": "f14.png",
+            "images_folder": "f14",
+            "dcs_folder": "f-14bu",
+            "enabled": true,
+            "home_icon": "f14_p.png",
+            "wip": false,
+            "popup_image": "f14_pop.png"
+        },
+        {
+            "id": "f16",
+            "name": "F-16C",
+            "model": "VIPER",
+            "catalog_prefix": "F16_",
+            "icon": "f16.png",
+            "images_folder": "f16",
+            "dcs_folder": "F-16C_50",
+            "enabled": true,
+            "home_icon": "f16_p.png",
+            "wip": false,
+            "popup_image": "f16_pop.png"
+        },
+        {
+            "id": "f18",
+            "name": "F/A-18C",
+            "model": "HORNET",
+            "catalog_prefix": "F18_",
+            "icon": "f18.png",
+            "images_folder": "f18",
+            "dcs_folder": "FA-18C_Hornet",
+            "enabled": true,
+            "home_icon": "f18_p.png",
+            "wip": false,
+            "popup_image": "f18_pop.png"
+        },
+        {
+            "id": "ah64d",
+            "name": "AH-64D",
+            "model": "APACHE (WIP)",
+            "catalog_prefix": "AH64D_",
+            "icon": "ah64d.png",
+            "images_folder": "ah64d",
+            "dcs_folder": "AH-64D_Apache",
+            "enabled": true,
+            "home_icon": "ah64d_p.png",
+            "wip": true,
+            "popup_image": "f14_pop.png"
+        },
+        {
+            "id": "ka-50",
+            "name": "KA-50",
+            "model": "BLACK SHARK (WIP)",
+            "catalog_prefix": "KA-50_",
+            "icon": "ka-50.png",
+            "images_folder": "ka-50",
+            "dcs_folder": "KA-50_BLACK_SHARK",
+            "enabled": true,
+            "home_icon": "ka50_p.png",
+            "wip": true,
+            "popup_image": "f14_pop.png"
+        }
+    ]
+}

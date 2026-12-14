@@ -1,6 +1,14 @@
 {
     "versions": [
         {
+            "version": "2.3.0",
+            "changes": [
+                "Mise à jour proposée automatiquement au lancement",
+                "Nouveau bouton « Tout installer",
+                "Modification visuelle du bouton \"Aperçu\""
+            ]
+        },
+        {
             "version": "2.2.0",
             "changes": [
                 "Les images sont téléchargées depuis internet et se mettent à jour toutes seules.",

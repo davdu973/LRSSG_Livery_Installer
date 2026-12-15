@@ -1,6 +1,12 @@
 {
     "versions": [
         {
+            "version": "2.3.1",
+            "changes": [
+                "Correction des erreurs SSL au démarrage et lors des téléchargements chez certains utilisateurs."
+            ]
+        },
+        {
             "version": "2.3.0",
             "changes": [
                 "Mise à jour proposée automatiquement au lancement",

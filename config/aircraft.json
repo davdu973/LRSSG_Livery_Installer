@@ -12,7 +12,7 @@
             "enabled": true,
             "home_icon": "f14_p.png",
             "wip": false,
-            "popup_image": "f14_pop.png"
+            "popup_image": "f14_pop.png",
             "variants": [
                 { "label": "Standard" },
                 {

@@ -1,6 +1,13 @@
 {
     "versions": [
         {
+            "version": "2.4.0",
+            "changes": [
+                "Nouveau : système de variantes. Un appareil peut désormais proposer plusieurs variantes de livrées, sélectionnables depuis la fenêtre de l'appareil.",
+                "L'application passe sous la bannière LRSSG : le nom « Reaper » n'est plus omniprésent dans l'interface, afin d'englober les escadrons Reaper et Eagle."
+            ]
+        },
+        {
             "version": "2.3.1",
             "changes": [
                 "Correction des erreurs SSL au démarrage et lors des téléchargements chez certains utilisateurs."

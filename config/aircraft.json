@@ -1,4 +1,3 @@
-
 {
     "aircraft": [
         {
@@ -12,7 +11,19 @@
             "enabled": true,
             "home_icon": "f14_p.png",
             "wip": false,
-            "popup_image": "f14_pop.png"
+            "popup_image": "f14_pop.png",
+            "callsign": "Reaper",
+            "archive_prefix": "LRSSG -  Reaper Squadron - ",
+            "variants": [
+                {
+                    "id": "test",
+                    "label": "TEST",
+                    "catalog_prefix": "F14_",
+                    "images_folder": "f16",
+                    "popup_image": "f16_pop.png",
+                    "name_suffix": " - Test"
+                }
+            ]
         },
         {
             "id": "f16",
@@ -25,7 +36,9 @@
             "enabled": true,
             "home_icon": "f16_p.png",
             "wip": false,
-            "popup_image": "f16_pop.png"
+            "popup_image": "f16_pop.png",
+            "callsign": "Reaper",
+            "archive_prefix": "LRSSG -  Reaper Squadron - ",
         },
         {
             "id": "f18",
@@ -38,7 +51,9 @@
             "enabled": true,
             "home_icon": "f18_p.png",
             "wip": false,
-            "popup_image": "f18_pop.png"
+            "popup_image": "f18_pop.png",
+            "callsign": "Reaper",
+            "archive_prefix": "LRSSG -  Reaper Squadron - ",
         },
         {
             "id": "ah64d",
@@ -51,7 +66,9 @@
             "enabled": true,
             "home_icon": "ah64d_p.png",
             "wip": true,
-            "popup_image": "f14_pop.png"
+            "popup_image": "f14_pop.png",
+            "callsign": "Eagle",
+            "archive_prefix": "LRSSG -  Eagle Squadron - "
         },
         {
             "id": "ka-50",
@@ -64,7 +81,9 @@
             "enabled": true,
             "home_icon": "ka50_p.png",
             "wip": true,
-            "popup_image": "f14_pop.png"
+            "popup_image": "f14_pop.png",
+            "callsign": "Eagle",
+            "archive_prefix": "LRSSG -  Eagle Squadron - "
         }
     ]
 }

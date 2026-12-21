@@ -13,6 +13,15 @@
             "home_icon": "f14_p.png",
             "wip": false,
             "popup_image": "f14_pop.png"
+            "variants": [
+                { "label": "Standard" },
+                {
+                    "label": "Noël",
+                    "match": "noel",
+                    "popup_image": "f14_noel_pop.png",
+                    "images_folder": "f14_noel"
+                }
+            ]
         },
         {
             "id": "f16",

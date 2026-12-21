@@ -18,7 +18,7 @@
                 {
                     "id": "test",
                     "label": "TEST",
-                    "catalog_prefix": "F14_",
+                    "catalog_prefix": "F14_TEST_",
                     "images_folder": "f16",
                     "popup_image": "f16_pop.png",
                     "name_suffix": " - Test"

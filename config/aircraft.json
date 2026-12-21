@@ -38,7 +38,7 @@
             "wip": false,
             "popup_image": "f16_pop.png",
             "callsign": "Reaper",
-            "archive_prefix": "LRSSG -  Reaper Squadron - ",
+            "archive_prefix": "LRSSG -  Reaper Squadron - "
         },
         {
             "id": "f18",
@@ -53,7 +53,7 @@
             "wip": false,
             "popup_image": "f18_pop.png",
             "callsign": "Reaper",
-            "archive_prefix": "LRSSG -  Reaper Squadron - ",
+            "archive_prefix": "LRSSG -  Reaper Squadron - "
         },
         {
             "id": "ah64d",

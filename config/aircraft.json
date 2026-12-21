@@ -13,17 +13,7 @@
             "wip": false,
             "popup_image": "f14_pop.png",
             "callsign": "Reaper",
-            "archive_prefix": "LRSSG -  Reaper Squadron - ",
-            "variants": [
-                {
-                    "id": "test",
-                    "label": "TEST",
-                    "catalog_prefix": "F14_TEST_",
-                    "images_folder": "f16",
-                    "popup_image": "f16_pop.png",
-                    "name_suffix": " - Test"
-                }
-            ]
+            "archive_prefix": "LRSSG -  Reaper Squadron - "
         },
         {
             "id": "f16",

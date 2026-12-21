@@ -43,17 +43,7 @@
             "wip": false,
             "popup_image": "f18_pop.png",
             "callsign": "Reaper",
-            "archive_prefix": "LRSSG -  Reaper Squadron - ",
-            "variants": [
-                {
-                    "id": "noel",
-                    "label": "NOEL",
-                    "catalog_prefix": "F18_NOEL_",
-                    "images_folder": "f18_noel",
-                    "popup_image": "f18_pop.png",
-                    "name_suffix": " - Noel"
-                }
-            ]
+            "archive_prefix": "LRSSG -  Reaper Squadron - "
         },
         {
             "id": "ah64d",

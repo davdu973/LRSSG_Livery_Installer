@@ -1,6 +1,15 @@
 {
     "versions": [
         {
+            "version": "2.4.5",
+            "changes": [
+                "La livrée de base peut porter le numéro 0 ou 99.",
+                "Suppression automatique de l'ancienne livrée 0 installée lorsqu'elle est remplacée par une 99 dans le catalogue.",
+                "Les variantes ont désormais leur propre livrée de base, cochée et verrouillée.",
+                "La suppression de l'ancienne 0 a lieu au chargement du catalogue, sans confirmation. La 99 doit ensuite être installée."
+            ]
+        },
+        {
             "version": "2.4.0",
             "changes": [
                 "Nouveau : système de variantes. Un appareil peut désormais proposer plusieurs variantes de livrées, sélectionnables depuis la fenêtre de l'appareil.",

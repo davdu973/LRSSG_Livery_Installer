@@ -67,7 +67,7 @@
             "catalog_prefix": "KA-50_",
             "icon": "ka-50.png",
             "images_folder": "ka-50",
-            "dcs_folder": "KA-50_BLACK_SHARK",
+            "dcs_folder": "Ka-50_3",
             "enabled": true,
             "home_icon": "ka50_p.png",
             "wip": false,

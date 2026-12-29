@@ -73,7 +73,7 @@
             "wip": false,
             "popup_image": "ka-50_pop.png",
             "callsign": "Eagle",
-            "archive_prefix": "LRSSG -  Eagle Squadron - ",
+            "archive_prefix": "LRSSG -  Eagle Squadron - Blackshark - ",
             "variants": [
                 {
                     "id": "tigershark",
@@ -81,6 +81,7 @@
                     "catalog_prefix": "KA-50_TIGERSHARK_",
                     "images_folder": "ka-50",
                     "popup_image": "ka-50_pop_tigershark.png",
+                    "archive_prefix": "LRSSG -  Eagle Squadron - Tigershark - "
                     "name_suffix": " - Tigershark"
                 }
             ]

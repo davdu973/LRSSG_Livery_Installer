@@ -225,6 +225,21 @@
             "aircraft": [
                 {
                     "id": "f18",
+                    "has_livery": true
+                },
+                {
+                    "id": "f14",
+                    "has_livery": true
+                }
+            ]
+        },
+        {
+            "id": "reaper 1-12",
+            "number": 12,
+            "callsign": "LOUKLES",
+            "aircraft": [
+                {
+                    "id": "f16",
                     "has_livery": false
                 }
             ]
